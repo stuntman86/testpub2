@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: testpub2
+  description: Flights application GitOps repository
+  annotations:
+    github.com/project-slug: stuntman86/testpub2
+spec:
+  type: service
+  lifecycle: production
+  owner: group:default/stuntman86
